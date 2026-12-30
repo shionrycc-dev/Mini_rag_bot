@@ -9,11 +9,7 @@ A small question-answering bot that answers from my own notes instead of guessin
 
 ## Example
 **Question:** How do I cook nasi lemak?
-**Answer:** [paste your bot's answer]
-
-## What I tried
-- Changed `top_k` from 2 to [your value]: [what happened]
-- Asked a question the notes can't answer ("[your question]"): [what the bot did]
+**Answer:** To make a good nasi lemak, cook the rice with coconut milk and pandan leaves.
 
 
 ## Limitations
@@ -32,3 +28,4 @@ Python, sentence-transformers, Hugging Face Transformers, Google Colab
 - Load notes from a text file or PDF instead of a hardcoded list
 - Try a stronger model
 - Add a simple interface
+
